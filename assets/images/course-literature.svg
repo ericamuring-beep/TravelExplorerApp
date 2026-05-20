@@ -1,0 +1,12 @@
+<svg width="300" height="180" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="courseGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#a8edea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fed6e3;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="300" height="180" fill="url(#courseGrad4)"/>
+  <circle cx="150" cy="60" r="30" fill="rgba(255,255,255,0.3)"/>
+  <rect x="80" y="110" width="140" height="40" rx="5" fill="rgba(255,255,255,0.2)"/>
+  <text x="150" y="138" font-size="14" text-anchor="middle" fill="white" font-weight="bold">Literature</text>
+</svg>
